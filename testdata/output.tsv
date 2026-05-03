@@ -1,0 +1,10 @@
+{"id":1,"a":null,"a":"x","b":null}
+{"id":2,"a":null,"a":null}
+{"id":3,"a":null,"a":null}
+{"id":4,"a":null,"a":"y","a":null}
+{"id":5,"a":1,"a":2,"b":true,"b":false}
+{"id":6,"a":{"k":null,"k":"v"}}
+{"id":7,"a":[{"k":null,"k":"x"},{"k":null,"k":null}]}
+{"id":8,"obj":{"x":null},"obj.x":"y"}
+{"id":9,"obj.x":"y","obj":{"x":null}}
+{"id":10,"amount":"934504962295726700000"}
